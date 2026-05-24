@@ -94,3 +94,91 @@ DFIP bridges the gap between enterprise web standards and tactical edge military
 
 This project maps out an implementation pathway advancing from concept to field validation over a 7-10 year horizon:
 
++-----------------------------------------------------------------------+
+
+
+|  Phase 1 (Years 0-2) -> TRL 1-3                                       |
+
+
+|  - Formal proof for dynamic-membership BFT bounds.                    |
+
+
+|  - ZK-SNARK circuit design for lightweight IFF proofs.                |
+
+
+|  - NS-3/EMANE network simulation of embedding sync.                   |
+
+
++-----------------------------------------------------------------------+
+
+
+|
+
+
+v
+
+
++-----------------------------------------------------------------------+
+
+
+|  Phase 2 (Years 2-4) -> TRL 3-5                                       |
+
+
+|  - Hardware-in-the-loop prototype on Jetson Orin NX.                  |
+
+
+|  - ZK satellite offload prototype via Starshield API.                |
+
+
+|  - Adversarial evaluations of Byzantine-resilient aggregation.        |
+
+
++-----------------------------------------------------------------------+
+
+
+|
+
+
+v
+
+
++-----------------------------------------------------------------------+
+
+
+|  Phase 3 & 4 (Years 4-10) -> TRL 5-9                                  |
+
+
+|  - 50-drone live-sky simulation in GPS-denied environments.           |
+
+
+|  - Red team adversarial testing & Starshield key management.          |
+
+
++-----------------------------------------------------------------------+
+
+---
+
+## 🤝 Contribution & Collaboration
+
+This repository is maintained by an **Independent Researcher**. The open-source community's advancements in federated learning, cryptography, and network topographies form the bedrock of this architecture. 
+
+We are currently seeking collaborators, researchers, and systems engineers to assist with **Phase 1 Simulation Frameworks (NS-3)** and **ZK Circuit Optimization**.
+
+* **Official Whitepaper Entry:** [Zenodo Record](https://doi.org/10.5281/zenodo.20365263)
+* **Open an Issue:** For architectural discussions, math validation, or protocol suggestions.
+
+---
+
+## 📜 Citation & Attributions
+
+If you use this protocol architecture or reference the DFIP framework in your research, please cite the preprint as follows:
+
+```bibtex
+@preprint{dfip2026,
+  title={DFIP: Decentralized Federated Intelligence Protocol: Engineering a Post-Cloud Architecture for Autonomous Swarm Intelligence in Contested Electromagnetic Environments},
+  author={Chang, Tsen Hsuan},
+  year={2026},
+  month={May},
+  doi={10.5281/zenodo.20365263},
+  note={Preprint}
+}
